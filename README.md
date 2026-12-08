@@ -1,14 +1,14 @@
 ## Hi, I'm Brum 👋
 **computer science student** at UNESP and a **computer vision researcher** (CNPq), advised by Prof. Dr. Leandro Neves.
 
-### background
-- my background is in full-stack software engineering, where i've worked with Java & Spring using PostgreSQL, and with AdvPL in ERP-Protheus systems (schedulers, ETL pipelines, database & release management)
-- currently, my focus is on neural network architectures for histopathological image classification (cancer detection), specifically exploring hybrid models (CNN + ViT), along with a novel data augmentation technique called complex network image transform, it's already outperformed GAN-based models on 4 out of 5 medical datasets tested (paper coming soon 👀)
-- open to new opportunities in Data & AI!
+### about me
+- my background is in full-stack software engineering, where i've worked with Java & Spring using PostgreSQL, and with AdvPL in ERP-Protheus systems (schedulers, ETL pipelines, database & release management);
+- i'm a researcher at computer vision, working primarily with classification of histopathological images, exploring a frontier data augmentation/feature extraction method using spatio-spectral networks;
+- open to opportunities in Data & AI or Software Engineering!
 
 ### core technologies
-- **research & AI:** Python, PyTorch, C++, C
-- **software engineering:** Java, Spring Framework, SQL, PostgreSQL, AdvPL
+- **research & AI:** Python, PyTorch, C++, C;
+- **software engineering:** Java, Spring Framework, SQL, PostgreSQL, AdvPL.
 
 ### contact me!
   <a href="https://www.linkedin.com/in/gabrielbrumdev/" target="_blank">
